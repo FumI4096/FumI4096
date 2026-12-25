@@ -1,6 +1,10 @@
 <img src="./banner.svg" width="100%" alt="Seimon Elias S. Maiquez" /> 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Bowlby+One&size=28&pause=1000&color=1FDDF7&center=true&width=600&lines=%22Pressure+makes+Diamonds%22;by+George+S.+Patton+Jr.)](https://git.io/typing-svg)
+<div align="center">
+
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Bowlby+One&size=28&pause=1000&color=1FDDF7&center=true&width=600&lines=%22Pressure+makes+Diamonds%22;by+George+S.+Patton+Jr.)](https://git.io/typing-svg)
+  
+</div>
 <h3 align="center">Building reliable Laravel & event-driven Kafka systems, reusable Packagist SDKs, and privacy-first browser computer vision tools.</h2>
 
 <p align="center">
