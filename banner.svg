@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" fill="none">
+  <defs>
+    <linearGradient id="accentLeft" x1="0" y1="0" x2="320" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="accentRight" x1="960" y1="0" x2="1280" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1280" height="380" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Solid deep GitHub Dark canvas -->
+    <rect width="1280" height="380" fill="#0D1117"/>
+
+    <!-- Minimal geometric circuit/angle accents on outer edges only (clean & modern) -->
+    <!-- Top-left angular lines -->
+    <g stroke="url(#accentLeft)" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+      <path d="M -20 96 L 96 28 L 164 146" stroke-width="4.5"/>
+      <path d="M 18 134 L 106 82 L 138 138" stroke-width="2" opacity="0.55"/>
+      <path d="M 82 -10 L 146 98 L 210 60" stroke-width="3" opacity="0.7"/>
+      <rect x="159" y="142" width="10" height="10" rx="2" fill="#2DD4BF" stroke="none"/>
+    </g>
+
+    <!-- Bottom-left subtle accent -->
+    <g stroke="#38BDF8" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+      <path d="M 48 395 L 128 310 L 182 362" stroke-width="3.5"/>
+      <path d="M 102 395 L 148 346" stroke-width="2" opacity="0.6"/>
+      <circle cx="182" cy="362" r="4" fill="#38BDF8" stroke="none"/>
+    </g>
+
+    <!-- Top-right angular lines -->
+    <g stroke="url(#accentRight)" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+      <path d="M 1050 -12 L 1168 118 L 1296 42" stroke-width="4.5"/>
+      <path d="M 1094 -10 L 1178 82 L 1244 44" stroke-width="2" opacity="0.55"/>
+      <rect x="1162" y="112" width="10" height="10" rx="2" fill="#38BDF8" stroke="none"/>
+    </g>
+
+    <!-- Bottom-right angular lines -->
+    <g stroke="url(#accentLeft)" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
+      <path d="M 1110 395 L 1205 278 L 1295 330" stroke-width="4"/>
+      <path d="M 1158 395 L 1218 320" stroke-width="2" opacity="0.55"/>
+      <circle cx="1205" cy="278" r="4.5" fill="#2DD4BF" stroke="none"/>
+    </g>
+
+    <!-- Centered Bold Typography Block (Simple, High-Contrast, Zero Clutter) -->
+    <text
+      x="640"
+      y="174"
+      text-anchor="middle"
+      font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+      font-size="56"
+      font-weight="800"
+      letter-spacing="2.2"
+      fill="#FFFFFF"
+    >SEIMON ELIAS S. MAIQUEZ</text>
+
+    <!-- Crisp Horizontal Divider Rule -->
+    <rect x="260" y="198" width="760" height="4" rx="2" fill="#FFFFFF"/>
+
+    <!-- Subtitle / Link Row -->
+    <g transform="translate(0, 240)">
+      <!-- Link Icon Badge -->
+      <circle cx="386" cy="-5" r="14" fill="#FFFFFF"/>
+      <path
+        d="M 381 -5 L 385 -9 A 3.5 3.5 0 0 1 390 -4 L 388 -2 M 391 -5 L 387 -1 A 3.5 3.5 0 0 1 382 -6 L 384 -8"
+        stroke="#0D1117"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <text
+        x="410"
+        y="1"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+        font-size="21"
+        font-weight="600"
+        fill="#E2E8F0"
+      >seimon.vercel.app</text>
+
+      <!-- Subtle Dot Separator -->
+      <circle cx="622" cy="-5" r="3" fill="#2DD4BF"/>
+
+      <!-- Role Tag -->
+      <text
+        x="642"
+        y="1"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+        font-size="21"
+        font-weight="500"
+        fill="#94A3B8"
+      >Full-Stack Systems &amp; Applied AI</text>
+    </g>
+  </g>
+
+  <!-- Subtle outer border -->
+  <rect x="0.5" y="0.5" width="1279" height="379" rx="16" stroke="#1E293B" stroke-width="1"/>
+</svg>
